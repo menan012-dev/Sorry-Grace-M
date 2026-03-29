@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Grace</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #ffd6e0, #fff1f5, #ffe4ec);
+      color: #4a2230;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 680px;
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 18px 50px rgba(120, 50, 80, 0.18);
+      text-align: center;
+      backdrop-filter: blur(6px);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 2.2rem;
+      color: #b03060;
+    }
+    p {
+      font-size: 1.08rem;
+      line-height: 1.7;
+      margin: 14px 0;
+    }
+    .message {
+      text-align: left;
+      background: #fff7fa;
+      border: 1px solid #f5c9d8;
+      border-radius: 18px;
+      padding: 18px;
+      margin: 22px 0 26px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    button {
+      border: none;
+      border-radius: 999px;
+      padding: 14px 22px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+    }
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+    .yes {
+      background: #d94f7a;
+      color: white;
+    }
+    .no {
+      background: #f3d7e1;
+      color: #6e3350;
+    }
+    .footer {
+      margin-top: 18px;
+      font-size: 0.92rem;
+      color: #8a6070;
+    }
+    .result {
+      margin-top: 24px;
+      padding: 18px;
+      border-radius: 18px;
+      display: none;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .result.show { display: block; }
+    .yes-result { background: #fff0f5; color: #8b2348; }
+    .no-result { background: #faf6f8; color: #6a4d58; }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <h1>Grace, I’m Really Sorry 💗</h1>
+
+    <div class="message">
+      <p>Grace, I never wanted to disappoint you.</p>
+      <p>I’m really sorry for being mean to you sometimes. You do not deserve that, and I hate that I’ve made you feel hurt.</p>
+      <p>I care about you so much, and that’s part of why I get upset a lot—but I know that doesn’t make it okay, and it’s not an excuse.</p>
+      <p>You mean so much to me, and I truly am sorry. I just hope you can see my heart and know that I never wanted to hurt you.</p>
+    </div>
+
+    <p>Can you forgive me?</p>
+
+    <div class="buttons">
+      <button class="yes" onclick="showYes()">Yes 💖</button>
+      <button class="no" onclick="showNo()">Not yet</button>
+    </div>
+
+    <div id="yesResult" class="result yes-result">
+      Thank you, Grace. That means so much to me. I’ll do my best to be better and show you with my actions. 💗
+    </div>
+
+    <div id="noResult" class="result no-result">
+      I understand, Grace. I’m still truly sorry, and I’ll respect your feelings. You matter so much to me. 💔
+    </div>
+
+    <p class="footer">Made with love for Grace.</p>
+
+  </div>
+
+  <script>
+    const yesResult = document.getElementById('yesResult');
+    const noResult = document.getElementById('noResult');
+
+    function showYes() {
+      yesResult.classList.add('show');
+      noResult.classList.remove('show');
+    }
+
+    function showNo() {
+      noResult.classList.add('show');
+      yesResult.classList.remove('show');
+    }
+  </script>
+</body>
+</html>
